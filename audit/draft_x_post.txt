@@ -1,0 +1,13 @@
+Independent audit of Prop. 2 in Variational Linear Attention (arXiv:2605.11196).
+
+The claim that the Jacobian J = I − a kᵀ has spectral norm exactly 1 for all unit a, k is false.
+
+Counterexample (c=3/5): ||J||₂² = 17/10 > 1.
+
+Exact formula (via Wadenbäck 2015, eq. 23):
+||J||₂² = (3 − 2c + √(5 − 4c))/2
+
+Full derivation, verification code, and audit:
+https://github.com/jacksonjp0311-gif/VLA-Jacobian-Correction
+
+#LinearAttention #NumericalLinearAlgebra

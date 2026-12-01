@@ -1,0 +1,23 @@
+Subject: Correction to Proposition 2 of Variational Linear Attention (arXiv:2605.11196)
+
+Dear Vishal Pandey and Gopal Singh,
+
+I have independently examined Proposition 2 of your preprint “Variational Linear Attention: Stable Associative Memory for Long-Context Transformers.” The claim that \( \|I - \hat{\alpha}\hat{k}^\top\|_2 = 1 \) for every pair of unit vectors is not correct.
+
+An explicit counterexample is
+\[
+k=(1,0)^\top,\quad a=(3/5,4/5)^\top,
+\]
+for which the spectral norm exceeds \( \sqrt{17/10} > 1 \). The exact value is given by the closed-form expression
+\[
+\|I-ak^\top\|_2^2 = \frac{3-2c+\sqrt{5-4c}}{2},\qquad c=a^\top k,
+\]
+which follows by specialisation of a 2015 result of Wadenbäck (arXiv:1512.03715, equation (23)).
+
+A complete, reproducible package containing the derivation, numerical verification, and independent audit is available at
+https://github.com/jacksonjp0311-gif/VLA-Jacobian-Correction
+
+The note is intended as a mathematical clarification; it does not address the empirical results reported in your work. I would welcome any comments.
+
+Best regards,  
+James Paul Jackson

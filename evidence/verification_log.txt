@@ -1,0 +1,4 @@
+Counterexample ||Jx||^2 = 1.7000000000 (formula 1.7062257748)
+Max absolute error over 100 random trials: 8.88e-16
+Symbolic larger eigenvalue: -c + sqrt(5 - 4*c)/2 + 3/2
+All checks passed.
