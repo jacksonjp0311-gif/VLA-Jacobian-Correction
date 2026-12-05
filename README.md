@@ -25,6 +25,10 @@ J = \begin{pmatrix}2/5 & 0\\-4/5 & 1\end{pmatrix}.
 \]
 For \( x = (1,-1)^\top/\sqrt{2} \) one has \( \|Jx\|^2 = 17/10 > 1 \). The exact squared norm is \( (9+\sqrt{65})/10 \approx 1.706226 \).
 
+## December 5 supplement: Proposition 3 exact recovery
+
+The [new mathematical supplement](docs/PROPOSITION3.md) gives an admissible one-key counterexample to the exact-recovery guarantee in §4.3. Under the published update, the recovered value is 6/√61 times the intended value, giving a 23.18% relative reconstruction error. It also distinguishes exact interpolation from regularized least-squares minimization. The original v1.0.0 evidence is preserved. Run `python code/verify_recovery.py` for the new exact rational checks. This is a scoped correction; the paper's empirical results and worldwide priority remain unverified.
+
 ## Directory
 
 ```
